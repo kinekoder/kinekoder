@@ -1,4 +1,4 @@
-## hei på deg !! 
+## hei på deg ;)
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kinekoder&label=Profile%20views&color=0e75b6&style=flat" alt="kinekoder" /> </p>
 
@@ -9,7 +9,7 @@
 - ⚡ Fun fact: i have a cat named mozart
 
 my technologies: 
-[![My skills]((https://skillicons.dev/icons?i=js,nodejs,npm,py,html,css,svelte,mysql,godot,git,github,figma,wordpress,ubuntu)](https://skillicons.dev))
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
 
 I love music !! <3
 <div align="left">
