@@ -2,8 +2,8 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kinekoder&label=Profile%20views&color=0e75b6&style=flat" alt="kinekoder" /> </p>
 
-- 🔭 I’m currently working on gyt games !! 
-- 🌱 I’m currently learning moreeee python
+- 🔭 I’m currently working on something secret .. 
+- 🌱 I’m currently learning C !!
 
 - 📫 How to reach me: kine.sandvik07@gmail.com
 - ⚡ Fun fact: i have a cat named mozart
