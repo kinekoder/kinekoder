@@ -10,9 +10,8 @@
 
 my technologies: 
 
-[![My skills]((https://skillicons.dev/icons?i=js,html,css,svelte,nodejs,npm,py,mysql,godot,git,github,figma,wordpress,ubuntu)](https://skillicons.dev))
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,mysql,svelte,py,godot,git,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,nodejs,html,css,mysql,svelte,py,godot,git,figma,wordpress)](https://skillicons.dev)
 
 I love music !! <3
 <div align="left">
